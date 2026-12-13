@@ -34,6 +34,7 @@ Web-based tools for generating QR codes without writing code. Most offer both st
 - [QR Nova](https://qrcodenova.com/) - Free QR code generator with permanent redirects and scan analytics. Codes never expire.
 - [ME-QR](https://me-qr.com/) - Free generator supporting dynamic codes, Google Analytics integration, and a digital menu builder.
 - [Scanova](https://scanova.io/) - Business-oriented platform with 16+ QR code types, white-label options, and API access.
+- [SmartToolsPro](https://smarttoolspro.com/custom-qr-code-generator) - Free static QR code generator with logo and brand-color customization, instant preview, and PNG/SVG downloads.
 - [GoQR.me](https://goqr.me/) - Simple generator and REST API (`api.qrserver.com`) for programmatic PNG/SVG/EPS generation; no account required.
 
 ---
